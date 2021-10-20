@@ -1,4 +1,3 @@
-# Internet Computer エコシステム一覧
 ※II: Internet Identity に対応。  
 ※記事: 日本語記事。敬称略。
 
