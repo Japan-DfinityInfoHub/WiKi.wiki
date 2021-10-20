@@ -25,7 +25,7 @@ InternetComputerは，WebAssemblyを仮想マシンとする分散システム�
 
 ## 📘 現状の課題
 
-* 32bitの制限による4GiBの容量制限　(→　WebAssemblyへのMemoty64の実装により将来的に解決)
+* 32bitの制限による4GiBの容量制限　(→　WebAssemblyへのMemory64の実装により[将来的に解決](https://forum.dfinity.org/t/increased-canister-smart-contract-memory/6148))
 * 64bit拡張後のインスタンスをホストするノードグループの物理的なストレージの限界　(→　複数のノードグループへの拡張により将来的に解決)
 * canister間呼び出しのAtomic性問題
 
