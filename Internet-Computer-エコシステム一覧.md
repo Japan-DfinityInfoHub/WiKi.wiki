@@ -4,7 +4,7 @@
 ## インフラ
 | 名前 | 説明 | GitHub | II | 記事 |
 | ---- | ---- | ---- | ---- | ---- |
-| [INTERNET IDENTITY](https://identity.ic0.app/) | Internet Identity により、ユーザーはInternetComputer上のdappsやウェブ上のサイトに匿名かつ安全にサインインすることができる。dappsをまたがってあなたのIDが追跡されることも無い。 | [○](https://github.com/dfinity/internet-identity) | ○ |  |
+| [INTERNET IDENTITY](https://identity.ic0.app/) | [[Internet Identity]] により、ユーザーはInternetComputer上のdappsやウェブ上のサイトに匿名かつ安全にサインインすることができる。dappsをまたがってあなたのIDが追跡されることも無い。 | [○](https://github.com/dfinity/internet-identity) | ○ |  |
 | [NNS DAPP](https://nns.ic0.app/) | NNSのフロントエンドdapp。誰もがInternetComputerのNetwork Nervous SystemとユーザーフレンドリーなUIで対話できる。ブロックチェーンを通じて完全にエンドツーエンドで提供されるこのdappでは、ICPの管理、ニューロンのステーキング、投票への参加、報酬の獲得 が可能。| - | ○ |  |
 | [FLEEK](https://fleek.co/) | Internet Computer の分散型のウェブホスティング。何千ものウェブページが展開されているFleekは、誰でも自分のコンテンツをWeb3.0で展開できる。| - | - |  |
 | [IC ROCKS](https://ic.rocks/) | コミュニティにより構築された Internet Computer のための完全な「ブロックエクスプローラー」です。トランザクションからネットワークのアップグレード、Cycleまですべてを追跡するIC.Rocksを使うことで、誰でも InternetComputerの内部構造を調べることができる。 | - | - |  |
